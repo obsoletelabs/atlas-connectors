@@ -19,7 +19,7 @@
   ],
   "media_type": "game",
   "provider_ids": {
-    "fixturegames": "LF-1001-DUP"
+    "fixturegames": "LF-1001"
   },
   "publisher": "Harbour Lights Interactive",
   "redirected_from": null,
@@ -38,10 +38,20 @@
   },
   "release_date": "2019-03-14",
   "release_year": 2019,
+  "scope": {
+    "ceiling": null,
+    "counts": {
+      "group": 0,
+      "local": 8,
+      "private": 0,
+      "public": 0
+    },
+    "widest": "local"
+  },
   "sources": [
     "fixturegames"
   ],
-  "title": "Lanternfall (duplicate entry)",
+  "title": "Lanternfall",
   "unmerged": [],
   "updated_at": "2026-01-01T00:00:00+00:00",
   "version": 5

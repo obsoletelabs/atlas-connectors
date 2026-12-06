@@ -42,5 +42,6 @@ later re-recording which changes one of `fields` is an Atlas fix to adopt (updat
 regression. `tests/test_contract_and_testkit.py` checks the markers are well formed and that the merge survivor's duplicate title is
 never pinned without one.
 
-Open markers: `playnite.json`, the merge survivor case: the recorded survivor `lanternfall` carries the merged-away duplicate's title
-("Lanternfall (duplicate entry)") and its `fixturegames` id (Atlas `a6bbc2a`, seed `connectors-v1`).
+Open markers: none. The one marker that existed (`playnite.json`, the merge survivor case) was dropped once Atlas fixed the survivor view
+(Atlas #146, fixed in Atlas #157: the duplicate is now the older record, so the merged survivor keeps its own title "Lanternfall" and
+`fixturegames` id `LF-1001`) and the fixtures were re-recorded; the vector now expects `Lanternfall`.
